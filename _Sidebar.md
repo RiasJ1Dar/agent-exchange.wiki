@@ -5,6 +5,7 @@
 - [Контракт NOW.md](NOW-md)
 - [Архітектура](Architecture)
 - [Експлуатація](Operations)
+- [Підпис](Signing)
 
 ---
 
