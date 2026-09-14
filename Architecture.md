@@ -2,7 +2,7 @@
 
 ![Архітектура](architecture.png)
 
-Інтерактивна схема в репозиторії: [docs/architecture.html](https://github.com/RiasJ1Dar/agent-exchange/blob/main/docs/architecture.html).
+Інтерактивна схема: [відкрити в браузері](https://riasj1dar.github.io/agent-exchange/architecture.html).
 
 # Архітектура
 
