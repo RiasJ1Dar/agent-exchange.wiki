@@ -1,5 +1,11 @@
 # Архітектура
 
+![Архітектура](architecture.png)
+
+Інтерактивна схема в репозиторії: [docs/architecture.html](https://github.com/RiasJ1Dar/agent-exchange/blob/main/docs/architecture.html).
+
+# Архітектура
+
 Чотири крейти в одному workspace. Залежності йдуть в один бік:
 `ui` і `mcp` спираються на `render` і `store`, `store` не знає ні про кого.
 
